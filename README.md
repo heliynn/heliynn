@@ -17,7 +17,7 @@
 <p align="center"><sub>╭・ ─────────── ♡ ─────────── ・╮</sub></p>
 
 <p align="center">
-<a href="https://servyy.pages.dev/"><img src="./.github/assets/readme-aura-component-3-9abe74ef.svg" width="236" height="50" /></a><a href="mailto:heliynn@proton.me"><img src="./.github/assets/readme-aura-component-4-81d1ed9e.svg" width="172" height="50" /></a>
+<a href="https://discord.com/users/744890716878012508"><img src="./.github/assets/readme-aura-component-3-e6167289.svg" width="196" height="50" /></a><a href="https://www.roblox.com/users/412570053/profile"><img src="./.github/assets/readme-aura-component-4-340a03dc.svg" width="196" height="50" /></a>
 </p>
 
 <p align="center"><sub>╰・ ─────────── ♡ ─────────── ・╯</sub></p>
