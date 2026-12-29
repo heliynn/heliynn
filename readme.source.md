@@ -156,7 +156,7 @@
 
 ```aura width=196 height=50 inline align=center link="https://discord.com/users/744890716878012508"
 <div style={{ width: '100%', height: '100%', position: 'relative', display: 'flex', fontFamily: 'Inter' }}>
-  <div style={{ position: 'absolute', top: 5, left: 6, width: 184, height: 40, borderRadius: 20, background: '#056CF4', border: '1px solid rgba(190,220,255,0.42)', display: 'flex' }} />
+  <div style={{ position: 'absolute', top: 5, left: 6, width: 184, height: 40, borderRadius: 20, background: '#5865F2', border: '1px solid rgba(255,255,255,0.32)', display: 'flex' }} />
   <div style={{ position: 'absolute', left: 85, top: 0, height: 50, display: 'flex', alignItems: 'center' }}>
     <div style={{ display: 'flex', fontSize: 13, fontWeight: 600, color: '#FFFFFF', letterSpacing: '0.4px' }}>{ 'Discord' }</div>
   </div>
@@ -170,13 +170,13 @@
 
 ```aura width=196 height=50 inline align=center link="https://www.roblox.com/users/412570053/profile"
 <div style={{ width: '100%', height: '100%', position: 'relative', display: 'flex', fontFamily: 'Inter' }}>
-  <div style={{ position: 'absolute', top: 5, left: 6, width: 184, height: 40, borderRadius: 20, background: '#056CF4', border: '1px solid rgba(190,220,255,0.42)', display: 'flex' }} />
+  <div style={{ position: 'absolute', top: 5, left: 6, width: 184, height: 40, borderRadius: 20, background: '#E3E3E3', border: '1px solid rgba(255,255,255,0.55)', display: 'flex' }} />
   <div style={{ position: 'absolute', left: 88, top: 0, height: 50, display: 'flex', alignItems: 'center' }}>
-    <div style={{ display: 'flex', fontSize: 13, fontWeight: 600, color: '#FFFFFF', letterSpacing: '0.4px' }}>{ 'Roblox' }</div>
+    <div style={{ display: 'flex', fontSize: 13, fontWeight: 600, color: '#232527', letterSpacing: '0.4px' }}>{ 'Roblox' }</div>
   </div>
   <svg width="196" height="50" viewBox="0 0 196 50" style={{ position: 'absolute', top: 0, left: 0 }}>
     <g transform="translate(64.5 16.5) scale(0.7083)">
-      <path d="M18.926 23.998 0 18.892 5.075.002 24 5.108ZM15.348 10.09l-5.282-1.453-1.414 5.273 5.282 1.453z" fill="#FFFFFF" />
+      <path d="M18.926 23.998 0 18.892 5.075.002 24 5.108ZM15.348 10.09l-5.282-1.453-1.414 5.273 5.282 1.453z" fill="#232527" />
     </g>
   </svg>
 </div>
