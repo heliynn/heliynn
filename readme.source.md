@@ -1,4 +1,4 @@
-```aura width=860 height=200 inline align=center
+```aura width=860 height=200 inline align=center link="https://servyy.pages.dev/"
 <div style={{
   width: '100%', height: '100%',
   background: 'linear-gradient(135deg, #090F1E 0%, #0E1830 50%, #0A1020 100%)',
