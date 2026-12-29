@@ -1,5 +1,4 @@
 
-
 ```aura width=860 height=200 link="https://collectioneur.github.io/readme-aura/"
 <div style={{
   width: '100%', height: '100%', background: '#0b1224',
@@ -104,12 +103,12 @@
     <img src={github?.user?.avatarUrl ?? 'https://github.com/heliynn.png'} width={88} height={88} style={{ borderRadius: 44 }} />
   </div>
 
-  <div style={{ display:'flex', flexDirection:'column', marginLeft:168, gap:8, zIndex: 10 }}>
+  <div style={{ display:'flex', flexDirection:'column', marginLeft:168, gap:8 }}>
     <div style={{ display:'flex', fontSize:38, fontWeight:800, color:'#ffffff', letterSpacing:'-1px', lineHeight:1 }}>
       { 'vanilla' }
     </div>
     <div style={{ display:'flex', fontSize:15, color:'rgba(180,165,255,0.8)', fontWeight:400, letterSpacing:'0.3px' }}>
-      {'servyy / servfur ୨୧ digital creations & little experiments'}
+      {'servyy / servfur · digital creations & little experiments'}
     </div>
     <div style={{ display:'flex', gap:8, marginTop:6, flexWrap: 'wrap' }}>
       {((github && github.languages && github.languages.length > 0)
@@ -135,6 +134,179 @@
   </div>
 ```
 
+```aura width=860 height=48
+<div style={{
+  width: '100%', height: '100%',
+  background: 'linear-gradient(90deg, #090F1E 0%, #0E1830 50%, #090F1E 100%)',
+  display: 'flex', alignItems: 'center', justifyContent: 'center',
+  position: 'relative', overflow: 'hidden', borderRadius: 16,
+  border: '1px solid rgba(145,174,234,0.20)'
+}}>
+
+  <style>{`
+    @keyframes cel-breathe {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes cel-twinkle {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.9; }
+    }
+    #cel-glow { animation: cel-breathe 9s ease-in-out infinite; }
+    #cel-moon { animation: cel-breathe 7s ease-in-out infinite; }
+    #cel-star-l, #cel-star-r { animation: cel-breathe 5.5s ease-in-out infinite; }
+    #cel-dot-1, #cel-dot-3 { animation: cel-twinkle 6s ease-in-out infinite; }
+    #cel-dot-2, #cel-dot-4 { animation: cel-twinkle 7.5s ease-in-out infinite reverse; }
+  `}</style>
+
+  <svg width="860" height="48" viewBox="0 0 860 48" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <radialGradient id="cel-halo" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stopColor="rgba(145,174,234,0.40)" />
+        <stop offset="45%" stopColor="rgba(169,154,219,0.18)" />
+        <stop offset="100%" stopColor="rgba(169,154,219,0)" />
+      </radialGradient>
+      <linearGradient id="cel-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stopColor="rgba(145,174,234,0)" />
+        <stop offset="100%" stopColor="rgba(199,214,245,0.60)" />
+      </linearGradient>
+      <linearGradient id="cel-line-r" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stopColor="rgba(199,214,245,0.60)" />
+        <stop offset="100%" stopColor="rgba(145,174,234,0)" />
+      </linearGradient>
+      <mask id="cel-moon-mask">
+        <rect x="0" y="0" width="860" height="48" fill="black" />
+        <circle cx="433" cy="24" r="8.2" fill="white" />
+        <circle cx="436.5" cy="21.3" r="7.2" fill="black" />
+      </mask>
+    </defs>
+
+    <ellipse id="cel-glow" cx="430" cy="24" rx="96" ry="24" fill="url(#cel-halo)" />
+
+    <line x1="72" y1="24" x2="394" y2="24" stroke="url(#cel-line-l)" strokeWidth="1" />
+    <line x1="466" y1="24" x2="788" y2="24" stroke="url(#cel-line-r)" strokeWidth="1" />
+
+    <circle id="cel-dot-1" cx="150" cy="24" r="1.4" fill="#AFC2E8" />
+    <circle id="cel-dot-2" cx="318" cy="24" r="1.1" fill="#A99ADB" />
+    <circle cx="232" cy="24" r="1" fill="#91AEEA" opacity="0.7" />
+    <circle id="cel-dot-3" cx="710" cy="24" r="1.4" fill="#AFC2E8" />
+    <circle id="cel-dot-4" cx="542" cy="24" r="1.1" fill="#A99ADB" />
+    <circle cx="628" cy="24" r="1" fill="#91AEEA" opacity="0.7" />
+
+    <path id="cel-star-l" d="M 404 16.5 L 406.3 21.7 L 411.5 24 L 406.3 26.3 L 404 31.5 L 401.7 26.3 L 396.5 24 L 401.7 21.7 Z" fill="#DCE7FF" opacity="0.88" />
+    <path id="cel-star-r" d="M 456 16.5 L 458.3 21.7 L 463.5 24 L 458.3 26.3 L 456 31.5 L 453.7 26.3 L 448.5 24 L 453.7 21.7 Z" fill="#DCE7FF" opacity="0.88" />
+    <circle cx="386" cy="24" r="1.5" fill="#91AEEA" opacity="0.85" />
+    <circle cx="474" cy="24" r="1.5" fill="#91AEEA" opacity="0.85" />
+
+    <g id="cel-moon">
+      <circle cx="437" cy="24" r="8" fill="rgba(145,174,234,0.16)" />
+      <g mask="url(#cel-moon-mask)">
+        <rect x="422" y="13" width="24" height="22" fill="#DCE7FF" />
+      </g>
+    </g>
+  </svg>
+</div>
+```
+
+<div align="center">
+
+### ୨୧ technologies
+
+<sub><i>a small constellation of languages &amp; tools i keep close</i></sub>
+
+<br/>
+
+<p align="center">
+  <img alt="C++" height="28" src="https://img.shields.io/badge/C%2B%2B-8FAEE8?style=for-the-badge&logo=cplusplus&logoColor=0B1224" />&nbsp;
+  <img alt="C#" height="28" src="https://img.shields.io/badge/C%23-A99ADB?style=for-the-badge&logo=dotnet&logoColor=0B1224" />&nbsp;
+  <img alt="HTML" height="28" src="https://img.shields.io/badge/HTML-C9D5EE?style=for-the-badge&logo=html5&logoColor=0B1224" />&nbsp;
+  <img alt="JavaScript" height="28" src="https://img.shields.io/badge/JavaScript-B7C4E2?style=for-the-badge&logo=javascript&logoColor=0B1224" />&nbsp;
+  <img alt="CSS" height="28" src="https://img.shields.io/badge/CSS-7E9BD4?style=for-the-badge&logo=css&logoColor=0B1224" />&nbsp;
+  <img alt="Python" height="28" src="https://img.shields.io/badge/Python-BFB2E2?style=for-the-badge&logo=python&logoColor=0B1224" />
+</p>
+
+<p align="center">
+  <img alt="Readme Aura" height="28" src="https://img.shields.io/badge/Readme%20Aura-22314F?style=for-the-badge&logo=readme&logoColor=DCE7FF" />&nbsp;
+  <img alt="GitHub Actions" height="28" src="https://img.shields.io/badge/GitHub%20Actions-22314F?style=for-the-badge&logo=githubactions&logoColor=DCE7FF" />&nbsp;
+  <img alt="Markdown" height="28" src="https://img.shields.io/badge/Markdown-22314F?style=for-the-badge&logo=markdown&logoColor=DCE7FF" />&nbsp;
+  <img alt="SVG" height="28" src="https://img.shields.io/badge/SVG-22314F?style=for-the-badge&logo=svg&logoColor=DCE7FF" />
+</p>
+
+</div>
+
+```aura width=860 height=48
+<div style={{
+  width: '100%', height: '100%',
+  background: 'linear-gradient(90deg, #090F1E 0%, #0E1830 50%, #090F1E 100%)',
+  display: 'flex', alignItems: 'center', justifyContent: 'center',
+  position: 'relative', overflow: 'hidden', borderRadius: 16,
+  border: '1px solid rgba(145,174,234,0.20)'
+}}>
+
+  <style>{`
+    @keyframes cel-breathe {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes cel-twinkle {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.9; }
+    }
+    #cel-glow { animation: cel-breathe 9s ease-in-out infinite; }
+    #cel-moon { animation: cel-breathe 7s ease-in-out infinite; }
+    #cel-star-l, #cel-star-r { animation: cel-breathe 5.5s ease-in-out infinite; }
+    #cel-dot-1, #cel-dot-3 { animation: cel-twinkle 6s ease-in-out infinite; }
+    #cel-dot-2, #cel-dot-4 { animation: cel-twinkle 7.5s ease-in-out infinite reverse; }
+  `}</style>
+
+  <svg width="860" height="48" viewBox="0 0 860 48" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <radialGradient id="cel-halo" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stopColor="rgba(145,174,234,0.40)" />
+        <stop offset="45%" stopColor="rgba(169,154,219,0.18)" />
+        <stop offset="100%" stopColor="rgba(169,154,219,0)" />
+      </radialGradient>
+      <linearGradient id="cel-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stopColor="rgba(145,174,234,0)" />
+        <stop offset="100%" stopColor="rgba(199,214,245,0.60)" />
+      </linearGradient>
+      <linearGradient id="cel-line-r" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stopColor="rgba(199,214,245,0.60)" />
+        <stop offset="100%" stopColor="rgba(145,174,234,0)" />
+      </linearGradient>
+      <mask id="cel-moon-mask">
+        <rect x="0" y="0" width="860" height="48" fill="black" />
+        <circle cx="433" cy="24" r="8.2" fill="white" />
+        <circle cx="436.5" cy="21.3" r="7.2" fill="black" />
+      </mask>
+    </defs>
+
+    <ellipse id="cel-glow" cx="430" cy="24" rx="96" ry="24" fill="url(#cel-halo)" />
+
+    <line x1="72" y1="24" x2="394" y2="24" stroke="url(#cel-line-l)" strokeWidth="1" />
+    <line x1="466" y1="24" x2="788" y2="24" stroke="url(#cel-line-r)" strokeWidth="1" />
+
+    <circle id="cel-dot-1" cx="150" cy="24" r="1.4" fill="#AFC2E8" />
+    <circle id="cel-dot-2" cx="318" cy="24" r="1.1" fill="#A99ADB" />
+    <circle cx="232" cy="24" r="1" fill="#91AEEA" opacity="0.7" />
+    <circle id="cel-dot-3" cx="710" cy="24" r="1.4" fill="#AFC2E8" />
+    <circle id="cel-dot-4" cx="542" cy="24" r="1.1" fill="#A99ADB" />
+    <circle cx="628" cy="24" r="1" fill="#91AEEA" opacity="0.7" />
+
+    <path id="cel-star-l" d="M 404 16.5 L 406.3 21.7 L 411.5 24 L 406.3 26.3 L 404 31.5 L 401.7 26.3 L 396.5 24 L 401.7 21.7 Z" fill="#DCE7FF" opacity="0.88" />
+    <path id="cel-star-r" d="M 456 16.5 L 458.3 21.7 L 463.5 24 L 458.3 26.3 L 456 31.5 L 453.7 26.3 L 448.5 24 L 453.7 21.7 Z" fill="#DCE7FF" opacity="0.88" />
+    <circle cx="386" cy="24" r="1.5" fill="#91AEEA" opacity="0.85" />
+    <circle cx="474" cy="24" r="1.5" fill="#91AEEA" opacity="0.85" />
+
+    <g id="cel-moon">
+      <circle cx="437" cy="24" r="8" fill="rgba(145,174,234,0.16)" />
+      <g mask="url(#cel-moon-mask)">
+        <rect x="422" y="13" width="24" height="22" fill="#DCE7FF" />
+      </g>
+    </g>
+  </svg>
+</div>
+```
 
 <div align="center">
 
@@ -145,4 +317,3 @@
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=heliynn&layout=compact&bg_color=0B1224&title_color=DCE7FF&text_color=AFC2E8&border_color=344B70&hide_border=false" height="165" />
 
 </div>
-
