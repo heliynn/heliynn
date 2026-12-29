@@ -15,7 +15,7 @@
 </div>
 ```
 
-<p align="center"><sub>✧ ─────────── ୨୧ ─────────── ✧</sub></p>
+<p align="center"><sub>✧ ─────────────────── ୨୧ ─────────────────── ✧</sub></p>
 
 ```aura width=860 height=280 inline align=center
 <div style={{ width: '100%', height: '100%', display: 'flex', gap: 14, position: 'relative', fontFamily: 'Inter' }}>
@@ -152,7 +152,7 @@
 </div>
 ```
 
-<p align="center"><sub>╭・ ─────────── ♡ ─────────── ・╮</sub></p>
+<p align="center"><sub>╭・ ─────────────────── ♡ ─────────────────── ・╮</sub></p>
 
 ```aura width=196 height=50 inline align=center link="https://discord.com/users/744890716878012508"
 <div style={{ width: '100%', height: '100%', position: 'relative', display: 'flex', fontFamily: 'Inter' }}>
@@ -182,4 +182,4 @@
 </div>
 ```
 
-<p align="center"><sub>╰・ ─────────── ♡ ─────────── ・╯</sub></p>
+<p align="center"><sub>╰・ ─────────────────── ♡ ─────────────────── ・╯</sub></p>
