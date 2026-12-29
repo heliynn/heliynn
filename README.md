@@ -1,11 +1,11 @@
 <p align="center">
-<a href="https://servyy.pages.dev/"><img src="./.github/assets/readme-aura-component-0-64657005.svg" width="860" height="240" /></a>
+<img src="./.github/assets/readme-aura-component-0-64657005.svg" width="860" height="240" />
 </p>
 
 <p align="center"><sub>✧ ─────────────────── ୨୧ ─────────────────── ✧</sub></p>
 
 <p align="center">
-<img src="./.github/assets/readme-aura-component-1-d8752afa.svg" width="860" height="280" />
+<img src="./.github/assets/readme-aura-component-1-94edfee9.svg" width="860" height="280" />
 </p>
 
 <p align="center"><sub>✦ ・ ☾ ・ ✦</sub></p>
