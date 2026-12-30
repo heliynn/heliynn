@@ -15,7 +15,7 @@
 </div>
 ```
 
-<p align="center"><sub>✧ ─────────────────── ୨୧ ─────────────────── ✧</sub></p>
+<p align="center"><sub>✧ ───────────────────────────────────── ୨୧ ───────────────────────────────────── ✧</sub></p>
 
 ```aura width=860 height=280 inline align=center
 <div style={{ width: '100%', height: '100%', display: 'flex', gap: 14, position: 'relative', fontFamily: 'Inter' }}>
@@ -90,8 +90,6 @@
 </div>
 ```
 
-<p align="center"><sub>✦ ・ ☾ ・ ✦</sub></p>
-
 ```aura width=860 height=200 inline align=center
 <div style={{
   width: '100%', height: '100%',
@@ -144,28 +142,50 @@
 
 <p align="center"><sub>╭・ ─────────────────── ♡ ─────────────────── ・╮</sub></p>
 
-```aura width=196 height=50 inline align=center link="https://discord.com/users/744890716878012508"
+```aura width=56 height=50 inline align=center link="https://discord.com/users/744890716878012508"
 <div style={{ width: '100%', height: '100%', position: 'relative', display: 'flex', fontFamily: 'Inter' }}>
-  <div style={{ position: 'absolute', top: 5, left: 6, width: 184, height: 40, borderRadius: 20, background: '#5865F2', border: '1px solid rgba(255,255,255,0.32)', display: 'flex' }} />
-  <div style={{ position: 'absolute', left: 85, top: 0, height: 50, display: 'flex', alignItems: 'center' }}>
-    <div style={{ display: 'flex', fontSize: 13, fontWeight: 600, color: '#FFFFFF', letterSpacing: '0.4px' }}>{ 'Discord' }</div>
-  </div>
-  <svg width="196" height="50" viewBox="0 0 196 50" style={{ position: 'absolute', top: 0, left: 0 }}>
-    <g transform="translate(61.5 16.5) scale(0.7083)">
+  <div style={{ position: 'absolute', top: 5, left: 8, width: 40, height: 40, borderRadius: 20, background: '#5865F2', border: '1px solid rgba(255,255,255,0.32)', display: 'flex' }} />
+  <svg width="56" height="50" viewBox="0 0 56 50" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <g transform="translate(18 15) scale(0.8333)">
       <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" fill="#FFFFFF" />
     </g>
   </svg>
 </div>
 ```
 
-```aura width=196 height=50 inline align=center link="https://www.roblox.com/users/412570053/profile"
+```aura width=232 height=50 inline align=center link="https://servyy.pages.dev/"
 <div style={{ width: '100%', height: '100%', position: 'relative', display: 'flex', fontFamily: 'Inter' }}>
-  <div style={{ position: 'absolute', top: 5, left: 6, width: 184, height: 40, borderRadius: 20, background: '#E3E3E3', border: '1px solid rgba(255,255,255,0.55)', display: 'flex' }} />
-  <div style={{ position: 'absolute', left: 88, top: 0, height: 50, display: 'flex', alignItems: 'center' }}>
-    <div style={{ display: 'flex', fontSize: 13, fontWeight: 600, color: '#232527', letterSpacing: '0.4px' }}>{ 'Roblox' }</div>
+  <div style={{ position: 'absolute', top: 5, left: 6, width: 220, height: 40, borderRadius: 20, background: 'linear-gradient(115deg, #0B49C8 0%, #056CF4 52%, #08307E 100%)', border: '1px solid rgba(190,220,255,0.48)', display: 'flex' }} />
+  <svg width="232" height="50" viewBox="0 0 232 50" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <clipPath id="wp-clip"><rect x="6" y="5" width="220" height="40" rx="20" /></clipPath>
+    </defs>
+    <g clipPath="url(#wp-clip)">
+      <circle cx="157.0" cy="8.0" r="0.36" fill="#E6F0FF" opacity="0.18" /><circle cx="162.2" cy="8.0" r="0.50" fill="#E6F0FF" opacity="0.22" /><circle cx="167.4" cy="8.0" r="0.60" fill="#E6F0FF" opacity="0.25" /><circle cx="172.6" cy="8.0" r="0.63" fill="#E6F0FF" opacity="0.25" /><circle cx="177.8" cy="8.0" r="0.59" fill="#E6F0FF" opacity="0.24" /><circle cx="183.0" cy="8.0" r="0.53" fill="#E6F0FF" opacity="0.23" /><circle cx="188.2" cy="8.0" r="0.54" fill="#E6F0FF" opacity="0.23" /><circle cx="193.4" cy="8.0" r="0.65" fill="#E6F0FF" opacity="0.26" /><circle cx="198.6" cy="8.0" r="0.91" fill="#E6F0FF" opacity="0.33" /><circle cx="203.8" cy="8.0" r="1.28" fill="#E6F0FF" opacity="0.44" /><circle cx="209.0" cy="8.0" r="1.65" fill="#E6F0FF" opacity="0.54" /><circle cx="214.2" cy="8.0" r="1.80" fill="#E6F0FF" opacity="0.59" /><circle cx="219.4" cy="8.0" r="1.80" fill="#E6F0FF" opacity="0.59" /><circle cx="224.6" cy="8.0" r="1.80" fill="#E6F0FF" opacity="0.59" /><circle cx="159.6" cy="13.2" r="0.42" fill="#E6F0FF" opacity="0.19" /><circle cx="164.8" cy="13.2" r="0.51" fill="#E6F0FF" opacity="0.22" /><circle cx="170.0" cy="13.2" r="0.53" fill="#E6F0FF" opacity="0.23" /><circle cx="175.2" cy="13.2" r="0.50" fill="#E6F0FF" opacity="0.22" /><circle cx="180.4" cy="13.2" r="0.48" fill="#E6F0FF" opacity="0.21" /><circle cx="185.6" cy="13.2" r="0.54" fill="#E6F0FF" opacity="0.23" /><circle cx="190.8" cy="13.2" r="0.71" fill="#E6F0FF" opacity="0.28" /><circle cx="196.0" cy="13.2" r="1.00" fill="#E6F0FF" opacity="0.36" /><circle cx="201.2" cy="13.2" r="1.37" fill="#E6F0FF" opacity="0.46" /><circle cx="206.4" cy="13.2" r="1.72" fill="#E6F0FF" opacity="0.56" /><circle cx="211.6" cy="13.2" r="1.85" fill="#E6F0FF" opacity="0.60" /><circle cx="216.8" cy="13.2" r="1.84" fill="#E6F0FF" opacity="0.60" /><circle cx="222.0" cy="13.2" r="1.84" fill="#E6F0FF" opacity="0.60" /><circle cx="227.2" cy="13.2" r="1.84" fill="#E6F0FF" opacity="0.60" /><circle cx="157.0" cy="18.4" r="0.35" fill="#E6F0FF" opacity="0.17" /><circle cx="162.2" cy="18.4" r="0.43" fill="#E6F0FF" opacity="0.20" /><circle cx="167.4" cy="18.4" r="0.45" fill="#E6F0FF" opacity="0.20" /><circle cx="172.6" cy="18.4" r="0.44" fill="#E6F0FF" opacity="0.20" /><circle cx="177.8" cy="18.4" r="0.46" fill="#E6F0FF" opacity="0.21" /><circle cx="183.0" cy="18.4" r="0.56" fill="#E6F0FF" opacity="0.23" /><circle cx="188.2" cy="18.4" r="0.77" fill="#E6F0FF" opacity="0.29" /><circle cx="193.4" cy="18.4" r="1.08" fill="#E6F0FF" opacity="0.38" /><circle cx="198.6" cy="18.4" r="1.43" fill="#E6F0FF" opacity="0.48" /><circle cx="203.8" cy="18.4" r="1.72" fill="#E6F0FF" opacity="0.56" /><circle cx="209.0" cy="18.4" r="1.82" fill="#E6F0FF" opacity="0.59" /><circle cx="214.2" cy="18.4" r="1.70" fill="#E6F0FF" opacity="0.56" /><circle cx="219.4" cy="18.4" r="1.70" fill="#E6F0FF" opacity="0.56" /><circle cx="224.6" cy="18.4" r="1.70" fill="#E6F0FF" opacity="0.56" /><circle cx="159.6" cy="23.6" r="0.37" fill="#E6F0FF" opacity="0.18" /><circle cx="164.8" cy="23.6" r="0.40" fill="#E6F0FF" opacity="0.19" /><circle cx="170.0" cy="23.6" r="0.41" fill="#E6F0FF" opacity="0.19" /><circle cx="175.2" cy="23.6" r="0.46" fill="#E6F0FF" opacity="0.21" /><circle cx="180.4" cy="23.6" r="0.60" fill="#E6F0FF" opacity="0.24" /><circle cx="185.6" cy="23.6" r="0.84" fill="#E6F0FF" opacity="0.31" /><circle cx="190.8" cy="23.6" r="1.14" fill="#E6F0FF" opacity="0.40" /><circle cx="196.0" cy="23.6" r="1.44" fill="#E6F0FF" opacity="0.48" /><circle cx="201.2" cy="23.6" r="1.66" fill="#E6F0FF" opacity="0.55" /><circle cx="206.4" cy="23.6" r="1.72" fill="#E6F0FF" opacity="0.56" /><circle cx="211.6" cy="23.6" r="1.51" fill="#E6F0FF" opacity="0.50" /><circle cx="216.8" cy="23.6" r="1.42" fill="#E6F0FF" opacity="0.48" /><circle cx="222.0" cy="23.6" r="1.42" fill="#E6F0FF" opacity="0.48" /><circle cx="227.2" cy="23.6" r="1.42" fill="#E6F0FF" opacity="0.48" /><circle cx="157.0" cy="28.8" r="0.32" fill="#E6F0FF" opacity="0.17" /><circle cx="162.2" cy="28.8" r="0.36" fill="#E6F0FF" opacity="0.18" /><circle cx="167.4" cy="28.8" r="0.39" fill="#E6F0FF" opacity="0.19" /><circle cx="172.6" cy="28.8" r="0.47" fill="#E6F0FF" opacity="0.21" /><circle cx="177.8" cy="28.8" r="0.63" fill="#E6F0FF" opacity="0.25" /><circle cx="183.0" cy="28.8" r="0.88" fill="#E6F0FF" opacity="0.32" /><circle cx="188.2" cy="28.8" r="1.17" fill="#E6F0FF" opacity="0.41" /><circle cx="193.4" cy="28.8" r="1.42" fill="#E6F0FF" opacity="0.48" /><circle cx="198.6" cy="28.8" r="1.56" fill="#E6F0FF" opacity="0.52" /><circle cx="203.8" cy="28.8" r="1.54" fill="#E6F0FF" opacity="0.51" /><circle cx="209.0" cy="28.8" r="1.34" fill="#E6F0FF" opacity="0.46" /><circle cx="214.2" cy="28.8" r="1.09" fill="#E6F0FF" opacity="0.38" /><circle cx="219.4" cy="28.8" r="1.09" fill="#E6F0FF" opacity="0.38" /><circle cx="224.6" cy="28.8" r="1.09" fill="#E6F0FF" opacity="0.38" /><circle cx="159.6" cy="34.0" r="0.33" fill="#E6F0FF" opacity="0.17" /><circle cx="164.8" cy="34.0" r="0.38" fill="#E6F0FF" opacity="0.18" /><circle cx="170.0" cy="34.0" r="0.48" fill="#E6F0FF" opacity="0.21" /><circle cx="175.2" cy="34.0" r="0.66" fill="#E6F0FF" opacity="0.26" /><circle cx="180.4" cy="34.0" r="0.90" fill="#E6F0FF" opacity="0.33" /><circle cx="185.6" cy="34.0" r="1.16" fill="#E6F0FF" opacity="0.40" /><circle cx="190.8" cy="34.0" r="1.35" fill="#E6F0FF" opacity="0.46" /><circle cx="196.0" cy="34.0" r="1.42" fill="#E6F0FF" opacity="0.48" /><circle cx="201.2" cy="34.0" r="1.34" fill="#E6F0FF" opacity="0.46" /><circle cx="206.4" cy="34.0" r="1.15" fill="#E6F0FF" opacity="0.40" /><circle cx="211.6" cy="34.0" r="0.87" fill="#E6F0FF" opacity="0.32" /><circle cx="216.8" cy="34.0" r="0.81" fill="#E6F0FF" opacity="0.31" /><circle cx="222.0" cy="34.0" r="0.81" fill="#E6F0FF" opacity="0.31" /><circle cx="227.2" cy="34.0" r="0.81" fill="#E6F0FF" opacity="0.31" /><circle cx="157.0" cy="39.2" r="0.31" fill="#E6F0FF" opacity="0.16" /><circle cx="162.2" cy="39.2" r="0.37" fill="#E6F0FF" opacity="0.18" /><circle cx="167.4" cy="39.2" r="0.49" fill="#E6F0FF" opacity="0.21" /><circle cx="172.6" cy="39.2" r="0.67" fill="#E6F0FF" opacity="0.27" /><circle cx="177.8" cy="39.2" r="0.90" fill="#E6F0FF" opacity="0.33" /><circle cx="183.0" cy="39.2" r="1.12" fill="#E6F0FF" opacity="0.39" /><circle cx="188.2" cy="39.2" r="1.25" fill="#E6F0FF" opacity="0.43" /><circle cx="193.4" cy="39.2" r="1.26" fill="#E6F0FF" opacity="0.43" /><circle cx="198.6" cy="39.2" r="1.14" fill="#E6F0FF" opacity="0.40" /><circle cx="203.8" cy="39.2" r="0.95" fill="#E6F0FF" opacity="0.34" /><circle cx="209.0" cy="39.2" r="0.76" fill="#E6F0FF" opacity="0.29" /><circle cx="214.2" cy="39.2" r="0.68" fill="#E6F0FF" opacity="0.27" /><circle cx="219.4" cy="39.2" r="0.68" fill="#E6F0FF" opacity="0.27" /><circle cx="224.6" cy="39.2" r="0.68" fill="#E6F0FF" opacity="0.27" /><circle cx="159.6" cy="44.4" r="0.36" fill="#E6F0FF" opacity="0.18" /><circle cx="164.8" cy="44.4" r="0.48" fill="#E6F0FF" opacity="0.21" /><circle cx="170.0" cy="44.4" r="0.66" fill="#E6F0FF" opacity="0.26" /><circle cx="175.2" cy="44.4" r="0.87" fill="#E6F0FF" opacity="0.32" /><circle cx="180.4" cy="44.4" r="1.05" fill="#E6F0FF" opacity="0.37" /><circle cx="185.6" cy="44.4" r="1.13" fill="#E6F0FF" opacity="0.40" /><circle cx="190.8" cy="44.4" r="1.09" fill="#E6F0FF" opacity="0.39" /><circle cx="196.0" cy="44.4" r="0.96" fill="#E6F0FF" opacity="0.35" /><circle cx="201.2" cy="44.4" r="0.79" fill="#E6F0FF" opacity="0.30" /><circle cx="206.4" cy="44.4" r="0.68" fill="#E6F0FF" opacity="0.27" /><circle cx="211.6" cy="44.4" r="0.70" fill="#E6F0FF" opacity="0.27" /><circle cx="216.8" cy="44.4" r="0.73" fill="#E6F0FF" opacity="0.28" /><circle cx="222.0" cy="44.4" r="0.73" fill="#E6F0FF" opacity="0.28" /><circle cx="227.2" cy="44.4" r="0.73" fill="#E6F0FF" opacity="0.28" />
+      <path d="M 160 10.8 Q 160.672 14.328 164.2 15 Q 160.672 15.672 160 19.2 Q 159.328 15.672 155.8 15 Q 159.328 14.328 160 10.8 Z" fill="#FFFFFF" opacity="0.9" />
+      <path d="M 206 9.6 Q 206.544 12.456 209.4 13 Q 206.544 13.544 206 16.4 Q 205.456 13.544 202.6 13 Q 205.456 12.456 206 9.6 Z" fill="#E6F0FF" opacity="0.8" />
+    </g>
+    <g fill="none" stroke="#FFFFFF" strokeLinecap="round">
+      <circle cx="28" cy="25" r="7.2" strokeWidth="1.5" />
+      <ellipse cx="28" cy="25" rx="3.2" ry="7.2" strokeWidth="1.3" />
+      <line x1="20.8" y1="25" x2="35.2" y2="25" strokeWidth="1.3" />
+    </g>
+    <g fill="none" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M 203 18 L 210 18 L 210 25" />
+      <path d="M 210 18 L 202.5 25.5" />
+    </g>
+  </svg>
+  <div style={{ position: 'absolute', left: 0, top: 0, width: 232, height: 50, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+    <div style={{ display: 'flex', fontSize: 14, fontWeight: 700, color: '#FFFFFF', letterSpacing: '0.4px', lineHeight: 1, paddingLeft: 2 }}>{ 'website' }</div>
   </div>
-  <svg width="196" height="50" viewBox="0 0 196 50" style={{ position: 'absolute', top: 0, left: 0 }}>
-    <g transform="translate(64.5 16.5) scale(0.7083)">
+</div>
+```
+
+```aura width=56 height=50 inline align=center link="https://www.roblox.com/users/412570053/profile"
+<div style={{ width: '100%', height: '100%', position: 'relative', display: 'flex', fontFamily: 'Inter' }}>
+  <div style={{ position: 'absolute', top: 5, left: 8, width: 40, height: 40, borderRadius: 20, background: '#E3E3E3', border: '1px solid rgba(255,255,255,0.55)', display: 'flex' }} />
+  <svg width="56" height="50" viewBox="0 0 56 50" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <g transform="translate(18 15) scale(0.8333)">
       <path d="M18.926 23.998 0 18.892 5.075.002 24 5.108ZM15.348 10.09l-5.282-1.453-1.414 5.273 5.282 1.453z" fill="#232527" />
     </g>
   </svg>
